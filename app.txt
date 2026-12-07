@@ -1,2 +1,3 @@
 Application Initialized
 Updated Application Header Styling
+Add footer section to application
